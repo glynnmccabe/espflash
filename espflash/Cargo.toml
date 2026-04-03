@@ -24,7 +24,7 @@ no-default-features = true
 rustdoc-args        = ["--cfg", "docsrs"]
 
 [[bin]]
-name              = "espflash"
+name              = "espflash-nixie"
 path              = "./src/bin/espflash.rs"
 required-features = ["cli", "serialport"]
 
